@@ -1,5 +1,26 @@
 # Changelog
 
+## [0.5.9](https://github.com/gbbirkisson/regop/compare/0.5.8...0.5.9) (2026-12-16)
+
+
+### Bug Fixes
+
+* conventional commit check ([#167](https://github.com/gbbirkisson/regop/issues/167)) ([f5b7bf1](https://github.com/gbbirkisson/regop/commit/f5b7bf17ade61b82439f81a349626ff1ea2cd084))
+* **deps:** update dependency cargo-dist to v0.33.1 ([#153](https://github.com/gbbirkisson/regop/issues/153)) ([889182c](https://github.com/gbbirkisson/regop/commit/889182caf448785a085cb66024f03e289a55a2f3))
+* **deps:** update dependency cargo-dist to v0.34.0 ([#156](https://github.com/gbbirkisson/regop/issues/156)) ([e02f7b5](https://github.com/gbbirkisson/regop/commit/e02f7b5bdd1d83392672585225da721146e140b9))
+* **deps:** update marocchino/sticky-pull-request-comment action to v4 ([#165](https://github.com/gbbirkisson/regop/issues/165)) ([af1b4ff](https://github.com/gbbirkisson/regop/commit/af1b4ffbc5c5ca464bfbb6d4e3d18ddc39d5c963))
+* **deps:** update marocchino/sticky-pull-request-comment action to v4.0.2 ([#168](https://github.com/gbbirkisson/regop/issues/168)) ([d9c97cf](https://github.com/gbbirkisson/regop/commit/d9c97cf88bda8c386974c3f573bb0f67d6d0b87f))
+* **deps:** update rust crate anyhow to v1.0.105 ([#161](https://github.com/gbbirkisson/regop/issues/161)) ([9ed6b36](https://github.com/gbbirkisson/regop/commit/9ed6b36d7310f3bea4061a6c3c80d8a38642687c))
+* **deps:** update rust crate clap to v4.6.10 ([#162](https://github.com/gbbirkisson/regop/issues/162)) ([7d7a9b9](https://github.com/gbbirkisson/regop/commit/7d7a9b999d80817d6b695355337afc3742c40a6c))
+* **deps:** update rust crate clap to v4.6.8 ([#158](https://github.com/gbbirkisson/regop/issues/158)) ([b1a9ed0](https://github.com/gbbirkisson/regop/commit/b1a9ed0a79f112fc9b506b3769b4e86720126aca))
+* **deps:** update rust crate clap to v4.6.9 ([#160](https://github.com/gbbirkisson/regop/issues/160)) ([ffff4c1](https://github.com/gbbirkisson/regop/commit/ffff4c157e8ba7d19de22988c062dbfc15393deb))
+* **deps:** update rust crate console to v0.16.8 ([#164](https://github.com/gbbirkisson/regop/issues/164)) ([418522d](https://github.com/gbbirkisson/regop/commit/418522d019a00f84e66cb52dcd55e08099e13a4b))
+* **deps:** update rust crate regex to v1.13.2 ([#159](https://github.com/gbbirkisson/regop/issues/159)) ([2926fdb](https://github.com/gbbirkisson/regop/commit/2926fdb6c7adc8abaaabdd0e4bc3dc9ef34da21e))
+* **deps:** update rust crate similar to v3.2.1 ([#155](https://github.com/gbbirkisson/regop/issues/155)) ([b39a36d](https://github.com/gbbirkisson/regop/commit/b39a36d7396f1796b221e3465187b74406025964))
+* **deps:** update rust crate similar to v3.3.0 ([#166](https://github.com/gbbirkisson/regop/issues/166)) ([dcf03c6](https://github.com/gbbirkisson/regop/commit/dcf03c6de4fa2b4a6af5a5746178a49039779903))
+* **deps:** update rust to v1.100.0 ([#157](https://github.com/gbbirkisson/regop/issues/157)) ([e2c159a](https://github.com/gbbirkisson/regop/commit/e2c159a4975189f7c4a7d96fe1b0c37e24f02095))
+* **deps:** update rust to v1.100.1 ([#163](https://github.com/gbbirkisson/regop/issues/163)) ([7cf8576](https://github.com/gbbirkisson/regop/commit/7cf85764d034123afc7c204385fa747af1fd2486))
+
 ## [0.5.8](https://github.com/gbbirkisson/regop/compare/0.5.7...0.5.8) (2026-10-16)
 
 
