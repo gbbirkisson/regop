@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.5.10](https://github.com/gbbirkisson/regop/compare/0.5.9...0.5.10) (2026-12-25)
+
+
+### Bug Fixes
+
+* **deps:** update rust to v1.101.0 ([#169](https://github.com/gbbirkisson/regop/issues/169)) ([4e8fcc2](https://github.com/gbbirkisson/regop/commit/4e8fcc212842b4712c4240038cc48ed522184860))
+
 ## [0.5.9](https://github.com/gbbirkisson/regop/compare/0.5.8...0.5.9) (2026-12-16)
 
 
